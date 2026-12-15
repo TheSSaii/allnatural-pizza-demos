@@ -1,3 +1,4 @@
+import { assetUrl } from '../utils/asset'
 export const business = {
   name: 'All Natural',
   tagline: 'Pizzería Artesanal',
@@ -451,28 +452,28 @@ export const catalogItems: CatalogItem[] = [...pizzaItems, ...simpleItems, ...dr
 
 export const originalMenuPages = [
   {
-    src: '/images/menu-pizzas.webp',
+    src: assetUrl('images/menu-pizzas.webp'),
     width: 1000,
     height: 1257,
     title: 'Pizzas',
     alt: 'Página original de la carta de All Natural con las pizzas tradicionales y sus tamaños.',
   },
   {
-    src: '/images/menu-de-la-casa.webp',
+    src: assetUrl('images/menu-de-la-casa.webp'),
     width: 738,
     height: 906,
     title: 'De la Casa',
     alt: 'Página original de la carta de All Natural con las pizzas De la Casa y los bordes rellenos.',
   },
   {
-    src: '/images/menu-calzones.webp',
+    src: assetUrl('images/menu-calzones.webp'),
     width: 1000,
     height: 1277,
     title: 'Calzones y lasañas',
     alt: 'Página original de la carta de All Natural con calzones, lasañas y maicitos gratinados.',
   },
   {
-    src: '/images/menu-bebidas.webp',
+    src: assetUrl('images/menu-bebidas.webp'),
     width: 1000,
     height: 1251,
     title: 'Bebidas',

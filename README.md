@@ -2,6 +2,11 @@
 
 Dos propuestas de demo para **All Natural, Pizzería Artesanal** (Copacabana, Antioquia), hechas con Vite + React + TypeScript + Tailwind CSS. Las dos son sitios completos, responsivos y sin backend: los pedidos y las reservas se envían por WhatsApp con el mensaje ya armado.
 
+- **Portada de las demos (GitHub Pages):** <https://thessaii.github.io/allnatural-pizza-demos/>
+- **Opción A publicada:** <https://thessaii.github.io/allnatural-pizza-demos/opcion-a/>
+- **Opción B publicada:** <https://thessaii.github.io/allnatural-pizza-demos/opcion-b/>
+- **Repositorio:** <https://github.com/TheSSaii/allnatural-pizza-demos>
+
 ## Cómo correrlas
 
 Cada opción es un proyecto independiente:

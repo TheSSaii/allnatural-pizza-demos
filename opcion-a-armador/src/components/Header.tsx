@@ -3,6 +3,7 @@ import { Menu, X } from 'lucide-react'
 import { business } from '../data/business'
 import { buildWhatsAppUrl } from '../utils/whatsapp'
 import { WhatsAppIcon } from './WhatsAppIcon'
+import { assetUrl } from '../utils/asset'
 
 const navLinks = [
   { href: '#carta', label: 'La carta' },
@@ -30,7 +31,7 @@ export function Header() {
       <div className="mx-auto flex h-20 max-w-[1240px] items-center justify-between gap-4 px-5 sm:px-8">
         <a href="#inicio" className="flex min-w-0 items-center gap-3">
           <img
-            src="/images/logo-square.webp"
+            src={assetUrl('images/logo-square.webp')}
             alt=""
             width={48}
             height={48}

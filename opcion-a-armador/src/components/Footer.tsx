@@ -3,6 +3,7 @@ import { business } from '../data/business'
 import { buildWhatsAppUrl } from '../utils/whatsapp'
 import { InstagramIcon } from './InstagramIcon'
 import { WhatsAppIcon } from './WhatsAppIcon'
+import { assetUrl } from '../utils/asset'
 
 export function Footer() {
   return (
@@ -12,7 +13,7 @@ export function Footer() {
           <div>
             <div className="flex items-center gap-3">
               <img
-                src="/images/logo-square.webp"
+                src={assetUrl('images/logo-square.webp')}
                 alt=""
                 width={56}
                 height={56}

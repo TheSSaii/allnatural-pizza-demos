@@ -1,5 +1,6 @@
 import { ArrowRight } from 'lucide-react'
 import { formatCOP } from '../data/business'
+import { assetUrl } from '../utils/asset'
 
 export function Highlights() {
   return (
@@ -27,7 +28,7 @@ export function Highlights() {
         <div className="mt-10 grid gap-5 lg:grid-cols-12">
           <article className="relative min-h-[500px] overflow-hidden rounded-[2.25rem_2.25rem_2.25rem_0.875rem] bg-ink lg:col-span-7 lg:row-span-2">
             <img
-              src="/images/pizza-5-carnes.webp"
+              src={assetUrl('images/pizza-5-carnes.webp')}
               alt="Pizza 5 Carnes de All Natural con jamón, pepperoni, salami, cabano y tocineta."
               width={900}
               height={829}
@@ -74,7 +75,7 @@ export function Highlights() {
           <div className="grid gap-5 sm:grid-cols-2 lg:col-span-5">
             <article className="overflow-hidden rounded-[1.25rem_2.25rem_2.25rem_2.25rem] border border-ink/10 bg-paper">
               <img
-                src="/images/pizza-closeup.webp"
+                src={assetUrl('images/pizza-closeup.webp')}
                 alt="Pizza artesanal con maicitos, pimentón, tocineta y albahaca."
                 width={1100}
                 height={613}

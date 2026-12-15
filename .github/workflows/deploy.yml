@@ -1,0 +1,75 @@
+name: Deploy demos a GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configurar Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            opcion-a-armador/package-lock.json
+            opcion-b-catalogo/package-lock.json
+
+      - name: Instalar y compilar Opción A (armador)
+        working-directory: opcion-a-armador
+        run: |
+          npm ci
+          npm run build
+        env:
+          VITE_BASE_PATH: /${{ github.event.repository.name }}/opcion-a/
+
+      - name: Instalar y compilar Opción B (catálogo)
+        working-directory: opcion-b-catalogo
+        run: |
+          npm ci
+          npm run build
+        env:
+          VITE_BASE_PATH: /${{ github.event.repository.name }}/opcion-b/
+
+      - name: Ensamblar sitio (portada + dos opciones)
+        run: |
+          mkdir -p dist/opcion-a dist/opcion-b
+          cp -R opcion-a-armador/dist/. dist/opcion-a/
+          cp -R opcion-b-catalogo/dist/. dist/opcion-b/
+          cp landing/index.html dist/index.html
+
+      - name: Configurar Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Subir artefacto
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Desplegar a GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

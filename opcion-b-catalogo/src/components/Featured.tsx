@@ -1,6 +1,7 @@
 import { ArrowRight, Plus } from 'lucide-react'
 import { formatCOP, pizzaSizes, type PizzaLineId, type SizeId } from '../data/business'
 import type { OrderLine } from '../hooks/useOrder'
+import { assetUrl } from '../utils/asset'
 
 interface FeaturedProps {
   onAdd: (line: Omit<OrderLine, 'qty'>) => void
@@ -26,7 +27,7 @@ const featuredItems: FeaturedItem[] = [
     sizeId: 'familiar',
     title: '5 Carnes',
     description: 'Jamón, pepperoni, salami, cabano y tocineta sobre base de tomate y queso mozzarella.',
-    image: '/images/pizza-5-carnes.webp',
+    image: assetUrl('images/pizza-5-carnes.webp'),
     imageAlt: 'Pizza 5 Carnes de All Natural recién salida del horno.',
     imageWidth: 900,
     imageHeight: 829,
@@ -38,7 +39,7 @@ const featuredItems: FeaturedItem[] = [
     sizeId: 'mediana',
     title: 'Napolitana',
     description: 'Base de tomate, queso mozzarella, tomate y albahaca. La clásica que siempre suma.',
-    image: '/images/hero-margherita.webp',
+    image: assetUrl('images/hero-margherita.webp'),
     imageAlt: 'Pizza Napolitana con albahaca fresca, tomates cherry y burrata sobre una tabla de madera.',
     imageWidth: 1100,
     imageHeight: 1458,
@@ -50,7 +51,7 @@ const featuredItems: FeaturedItem[] = [
     sizeId: 'familiar',
     title: 'De la Casa',
     description: 'Pepperoni, cabano, salami, albahaca, pimentón, maíz dulce y un toque de balsámico.',
-    image: '/images/pizza-pepperoni.webp',
+    image: assetUrl('images/pizza-pepperoni.webp'),
     imageAlt: 'Pizza De la Casa con pepperoni, pimentón, maíz y albahaca, acompañada de una cerveza.',
     imageWidth: 738,
     imageHeight: 885,

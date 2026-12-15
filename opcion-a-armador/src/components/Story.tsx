@@ -1,5 +1,6 @@
 import { Bike, CalendarCheck, Star, Wallet } from 'lucide-react'
 import { business, formatCOP } from '../data/business'
+import { assetUrl } from '../utils/asset'
 
 const smallFacts = [
   { icon: Bike, title: 'Domicilio por WhatsApp', text: 'Confirma cobertura, costo y tiempo al escribirnos.' },
@@ -17,7 +18,7 @@ export function Story() {
         <div className="grid grid-cols-12 gap-4">
           <div className="col-span-7 overflow-hidden rounded-[2.25rem_2.25rem_0.875rem_2.25rem] border border-cream/10">
             <img
-              src="/images/pizza-mesa.webp"
+              src={assetUrl('images/pizza-mesa.webp')}
               alt="Pizza artesanal servida en la mesa de All Natural, con un cliente disfrutando del restaurante al fondo."
               width={1100}
               height={1467}
@@ -28,7 +29,7 @@ export function Story() {
           <div className="col-span-5 flex flex-col gap-4">
             <div className="overflow-hidden rounded-[1rem_2.25rem_2.25rem_2.25rem] border border-cream/10">
               <img
-                src="/images/pizza-closeup.webp"
+                src={assetUrl('images/pizza-closeup.webp')}
                 alt="Primer plano de una pizza artesanal con maicitos, pimentón, tocineta y albahaca."
                 width={1100}
                 height={613}
@@ -38,7 +39,7 @@ export function Story() {
             </div>
             <div className="overflow-hidden rounded-[2.25rem_2.25rem_2.25rem_1rem] border-4 border-cream/10">
               <img
-                src="/images/logo-square.webp"
+                src={assetUrl('images/logo-square.webp')}
                 alt="Logo ilustrado de All Natural Pizzería Artesanal."
                 width={800}
                 height={800}

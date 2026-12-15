@@ -1,6 +1,7 @@
 import { ArrowDown, CalendarCheck, Star } from 'lucide-react'
 import { getOpenStatus } from '../utils/schedule'
 import { buildWhatsAppUrl } from '../utils/whatsapp'
+import { assetUrl } from '../utils/asset'
 
 const reservationMessage =
   'Hola All Natural, quiero reservar una mesa. ¿Me confirman disponibilidad?'
@@ -90,7 +91,7 @@ export function Hero() {
         <div className="relative mx-auto h-[470px] w-full max-w-[560px] animate-rise [animation-delay:120ms] sm:h-[560px] lg:h-[620px] lg:max-w-none">
           <div className="absolute right-0 top-0 h-[88%] w-[74%] overflow-hidden rounded-[2.5rem_2.5rem_0.75rem_2.5rem] bg-espresso-2 shadow-[0_36px_70px_-30px_rgba(0,0,0,0.8)]">
             <img
-              src="/images/hero-margherita.webp"
+              src={assetUrl('images/hero-margherita.webp')}
               alt="Pizza artesanal con burrata, tomates cherry y albahaca sobre una tabla de madera, con el letrero de All Natural detrás."
               width={1100}
               height={1458}
@@ -102,7 +103,7 @@ export function Hero() {
 
           <div className="absolute bottom-0 left-0 h-[44%] w-[54%] overflow-hidden rounded-[1.75rem] border-4 border-espresso bg-espresso-2 shadow-2xl">
             <img
-              src="/images/pizza-pepperoni.webp"
+              src={assetUrl('images/pizza-pepperoni.webp')}
               alt="Pizza De la Casa con pepperoni, pimentón, maíz dulce y albahaca, acompañada de una cerveza."
               width={738}
               height={885}
