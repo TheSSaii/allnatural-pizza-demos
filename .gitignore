@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# Material de trabajo local (los derivados ya viven en cada opción)
+_deploy/
+_source/
