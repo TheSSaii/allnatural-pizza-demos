@@ -114,6 +114,9 @@ export function Footer() {
           <p>
             © {new Date().getFullYear()} All Natural · Pizzería Artesanal. Precios de referencia; confirma
             disponibilidad y recargos por WhatsApp.
+            <span className="mt-1 block text-cream/45">
+              Propuesta no oficial, sin afiliación con la marca; se retira a solicitud del negocio.
+            </span>
           </p>
           <a href="#inicio" className="inline-flex w-fit items-center gap-2 font-bold text-cream/70 transition-colors hover:text-mustard">
             Volver arriba

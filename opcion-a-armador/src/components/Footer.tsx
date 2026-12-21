@@ -86,7 +86,12 @@ export function Footer() {
         </div>
 
         <div className="flex flex-col-reverse gap-4 pt-6 text-xs text-cream/60 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} All Natural · Pizzería Artesanal. Precios de referencia; confirma disponibilidad y recargos por WhatsApp.</p>
+          <p>
+            © {new Date().getFullYear()} All Natural · Pizzería Artesanal. Precios de referencia; confirma disponibilidad y recargos por WhatsApp.
+            <span className="mt-1 block text-cream/45">
+              Propuesta no oficial, sin afiliación con la marca; se retira a solicitud del negocio.
+            </span>
+          </p>
           <a href="#inicio" className="inline-flex w-fit items-center gap-2 font-bold text-cream/70 transition-colors hover:text-gold">
             Volver arriba
             <ArrowUp className="h-3.5 w-3.5" aria-hidden="true" />
